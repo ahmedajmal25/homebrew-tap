@@ -1,10 +1,10 @@
 cask "portcaptain" do
-  version "1.1.1"
-  sha256 "318b0791453ff6fa35eae2b10f6346a752dc01ccd05e144e07c31eb1fab4f7c1"
+  version "1.2"
+  sha256 "268a9926866f3fb8ca38c7cf017e99c0de52ad103332eb603c31cf2bf38c741e"
 
   url "https://github.com/ahmedajmal25/PortCaptain/releases/download/v#{version}/PortCaptain.zip"
   name "PortCaptain"
-  desc "Menu bar app that shows, stops and restarts local dev servers"
+  desc "Menu bar app that shows, stops and starts local dev servers"
   homepage "https://github.com/ahmedajmal25/PortCaptain"
 
   livecheck do
