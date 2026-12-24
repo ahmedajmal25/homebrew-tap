@@ -1,6 +1,6 @@
 cask "portcaptain" do
-  version "1.2"
-  sha256 "268a9926866f3fb8ca38c7cf017e99c0de52ad103332eb603c31cf2bf38c741e"
+  version "1.3"
+  sha256 "d48e4ed02fa6be53e77d9846bc4fa194b8d021b376894d8f7b69e071bc9607b4"
 
   url "https://github.com/ahmedajmal25/PortCaptain/releases/download/v#{version}/PortCaptain.zip"
   name "PortCaptain"

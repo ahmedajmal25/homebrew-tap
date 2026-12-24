@@ -1,8 +1,8 @@
 class PortcaptainCli < Formula
   desc "Show, stop and find ports of local dev servers with the port command"
   homepage "https://github.com/ahmedajmal25/PortCaptain"
-  url "https://github.com/ahmedajmal25/PortCaptain/releases/download/v1.2/port-command.zip"
-  sha256 "fae22ed8f80bbdda9d9bb23de7fb19f4ff96d6602e00422c622fd1dce40e4f65"
+  url "https://github.com/ahmedajmal25/PortCaptain/releases/download/v1.3/port-command.zip"
+  sha256 "6ab8be695b8c09878b644dd805870dd9ccf8629f54ca5c72caa015f2f766bc9d"
   license "MIT"
 
   depends_on arch: :arm64
